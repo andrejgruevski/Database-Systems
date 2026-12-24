@@ -1,9 +1,10 @@
 /*
-Да се напише DML израз со кој за секој ресторан ќе се прикаже јадењето со најголема доставена количина. Ако има повеќе такви јадења, прикажете ги сите.
+Да се напише DML израз со кој ќе се прикажат корисниците што имаат барем 2 доставени нарачки.
 
-Колони: restaurant_name, dish_name, total_quantity
+Колони: customer_id, name, delivered_count (број на доставени нарачки)
 
-Подредете ги резултатите според restaurant_name, а потоа според dish_name.
+Подредете ги резултатите според delivered_count во опаѓачки редослед, а потоа според customer_id.
+
 */
 SELECT c.customer_id, c.name, COUNT(*) AS delivered_count
 FROM Customer c
